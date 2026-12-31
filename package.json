@@ -1,0 +1,42 @@
+{
+  "name": "@ezstats/website-launch",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "bin": {
+    "website-launch": "./bin/website-launch.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "parse5": "8.1.1",
+    "saxes": "6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ezStats-io/website-launch.git"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/ezStats-io/website-launch#readme",
+  "bugs": {
+    "url": "https://github.com/ezStats-io/website-launch/issues"
+  },
+  "description": "Offline build, redirect and measurement checks for website launches.",
+  "keywords": [
+    "website-testing",
+    "technical-seo",
+    "agent-skills",
+    "deployment"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
